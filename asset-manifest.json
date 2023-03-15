@@ -1,16 +1,14 @@
 {
   "files": {
-    "main.css": "/static/css/main.073c9b0a.css",
-    "main.js": "/static/js/main.f147002e.js",
-    "static/js/787.bad3c974.chunk.js": "/static/js/787.bad3c974.chunk.js",
-    "static/media/logo.svg": "/static/media/logo.6ce24c58023cc2f8fd88fe9d219db6c6.svg",
+    "main.css": "/static/css/main.43d2a93c.css",
+    "main.js": "/static/js/main.eab6e5ff.js",
+    "static/media/exeterQuayside.jpg": "/static/media/exeterQuayside.beb74b2f7f08a882c51d.jpg",
     "index.html": "/index.html",
-    "main.073c9b0a.css.map": "/static/css/main.073c9b0a.css.map",
-    "main.f147002e.js.map": "/static/js/main.f147002e.js.map",
-    "787.bad3c974.chunk.js.map": "/static/js/787.bad3c974.chunk.js.map"
+    "main.43d2a93c.css.map": "/static/css/main.43d2a93c.css.map",
+    "main.eab6e5ff.js.map": "/static/js/main.eab6e5ff.js.map"
   },
   "entrypoints": [
-    "static/css/main.073c9b0a.css",
-    "static/js/main.f147002e.js"
+    "static/css/main.43d2a93c.css",
+    "static/js/main.eab6e5ff.js"
   ]
 }
