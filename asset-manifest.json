@@ -1,14 +1,14 @@
 {
   "files": {
-    "main.css": "/static/css/main.4b2fee35.css",
-    "main.js": "/static/js/main.5210df25.js",
+    "main.css": "/static/css/main.c7170eee.css",
+    "main.js": "/static/js/main.33d7862d.js",
     "static/media/exeterQuayside.jpg": "/static/media/exeterQuayside.beb74b2f7f08a882c51d.jpg",
     "index.html": "/index.html",
-    "main.4b2fee35.css.map": "/static/css/main.4b2fee35.css.map",
-    "main.5210df25.js.map": "/static/js/main.5210df25.js.map"
+    "main.c7170eee.css.map": "/static/css/main.c7170eee.css.map",
+    "main.33d7862d.js.map": "/static/js/main.33d7862d.js.map"
   },
   "entrypoints": [
-    "static/css/main.4b2fee35.css",
-    "static/js/main.5210df25.js"
+    "static/css/main.c7170eee.css",
+    "static/js/main.33d7862d.js"
   ]
 }
