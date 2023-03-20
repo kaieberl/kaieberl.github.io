@@ -1,14 +1,20 @@
 {
   "files": {
-    "main.css": "/static/css/main.c8a14433.css",
-    "main.js": "/static/js/main.9d68e94f.js",
+    "main.css": "/static/css/main.ee43a242.css",
+    "main.js": "/static/js/main.85cb92eb.js",
+    "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
+    "static/media/exeterA320neo.jpg": "/static/media/exeterA320neo.1159d0209c963e9b06c9.jpg",
+    "static/media/exeterBus.jpg": "/static/media/exeterBus.c27df44adb013225908c.jpg",
     "static/media/exeterQuayside.jpg": "/static/media/exeterQuayside.beb74b2f7f08a882c51d.jpg",
+    "static/media/exeterExeBridge.jpg": "/static/media/exeterExeBridge.10871bf2e4591d77b83a.jpg",
+    "static/media/mucA350.JPG": "/static/media/mucA350.096a85e322bbc15b589d.JPG",
+    "static/media/mucA320neo.JPG": "/static/media/mucA320neo.a56e63197524258dbb25.JPG",
     "index.html": "/index.html",
-    "main.c8a14433.css.map": "/static/css/main.c8a14433.css.map",
-    "main.9d68e94f.js.map": "/static/js/main.9d68e94f.js.map"
+    "main.ee43a242.css.map": "/static/css/main.ee43a242.css.map",
+    "main.85cb92eb.js.map": "/static/js/main.85cb92eb.js.map"
   },
   "entrypoints": [
-    "static/css/main.c8a14433.css",
-    "static/js/main.9d68e94f.js"
+    "static/css/main.ee43a242.css",
+    "static/js/main.85cb92eb.js"
   ]
 }
