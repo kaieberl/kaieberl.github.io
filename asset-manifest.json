@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.687a38fd.css",
-    "main.js": "/static/js/main.62076079.js",
+    "main.css": "/static/css/main.619e9f04.css",
+    "main.js": "/static/js/main.b8480bd0.js",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
     "static/media/otteryChurch.jpg": "/static/media/otteryChurch.07dd4b5d9142322b5495.jpg",
     "static/media/exeterA320neo.jpg": "/static/media/exeterA320neo.1159d0209c963e9b06c9.jpg",
@@ -12,13 +12,14 @@
     "static/media/augsburgPorsche.JPG": "/static/media/augsburgPorsche.6fae182415b6f37bddd3.JPG",
     "static/media/mucA350.JPG": "/static/media/mucA350.096a85e322bbc15b589d.JPG",
     "static/media/exeterCarNight.JPG": "/static/media/exeterCarNight.9d10a190ef81fb5235fb.JPG",
+    "static/media/bodenseeNight.JPG": "/static/media/bodenseeNight.72bd31af3a2adb0e184c.JPG",
     "static/media/mucA320neo.JPG": "/static/media/mucA320neo.a56e63197524258dbb25.JPG",
     "index.html": "/index.html",
-    "main.687a38fd.css.map": "/static/css/main.687a38fd.css.map",
-    "main.62076079.js.map": "/static/js/main.62076079.js.map"
+    "main.619e9f04.css.map": "/static/css/main.619e9f04.css.map",
+    "main.b8480bd0.js.map": "/static/js/main.b8480bd0.js.map"
   },
   "entrypoints": [
-    "static/css/main.687a38fd.css",
-    "static/js/main.62076079.js"
+    "static/css/main.619e9f04.css",
+    "static/js/main.b8480bd0.js"
   ]
 }
