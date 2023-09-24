@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.619e9f04.css",
-    "main.js": "/static/js/main.b8480bd0.js",
+    "main.css": "/static/css/main.2367c3bd.css",
+    "main.js": "/static/js/main.452716e1.js",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
     "static/media/otteryChurch.jpg": "/static/media/otteryChurch.07dd4b5d9142322b5495.jpg",
     "static/media/exeterA320neo.jpg": "/static/media/exeterA320neo.1159d0209c963e9b06c9.jpg",
@@ -15,11 +15,11 @@
     "static/media/bodenseeNight.JPG": "/static/media/bodenseeNight.72bd31af3a2adb0e184c.JPG",
     "static/media/mucA320neo.JPG": "/static/media/mucA320neo.a56e63197524258dbb25.JPG",
     "index.html": "/index.html",
-    "main.619e9f04.css.map": "/static/css/main.619e9f04.css.map",
-    "main.b8480bd0.js.map": "/static/js/main.b8480bd0.js.map"
+    "main.2367c3bd.css.map": "/static/css/main.2367c3bd.css.map",
+    "main.452716e1.js.map": "/static/js/main.452716e1.js.map"
   },
   "entrypoints": [
-    "static/css/main.619e9f04.css",
-    "static/js/main.b8480bd0.js"
+    "static/css/main.2367c3bd.css",
+    "static/js/main.452716e1.js"
   ]
 }
