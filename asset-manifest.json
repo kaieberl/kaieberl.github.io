@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.5e2b7765.css",
-    "main.js": "/static/js/main.a6c24f11.js",
+    "main.css": "/static/css/main.824d4494.css",
+    "main.js": "/static/js/main.cda84908.js",
     "static/media/tokyo_skyline.JPG": "/static/media/tokyo_skyline.a3c168ef249db8e64b9b.JPG",
     "static/media/tokyo_palace.JPG": "/static/media/tokyo_palace.93c3bc0730220f9afc3c.JPG",
     "static/media/tokyo_palace_water.JPG": "/static/media/tokyo_palace_water.d82a9374cedafa634a96.JPG",
@@ -44,11 +44,11 @@
     "static/media/sound_wave.jpg": "/static/media/sound_wave.1770e9bde4cf76b16eda.jpg",
     "static/media/kanji_relations.png": "/static/media/kanji_relations.e166863d9b3e10c427cb.png",
     "index.html": "/index.html",
-    "main.5e2b7765.css.map": "/static/css/main.5e2b7765.css.map",
-    "main.a6c24f11.js.map": "/static/js/main.a6c24f11.js.map"
+    "main.824d4494.css.map": "/static/css/main.824d4494.css.map",
+    "main.cda84908.js.map": "/static/js/main.cda84908.js.map"
   },
   "entrypoints": [
-    "static/css/main.5e2b7765.css",
-    "static/js/main.a6c24f11.js"
+    "static/css/main.824d4494.css",
+    "static/js/main.cda84908.js"
   ]
 }
