@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.824d4494.css",
-    "main.js": "/static/js/main.4aba83a5.js",
+    "main.css": "/static/css/main.0342bef5.css",
+    "main.js": "/static/js/main.9b8b9a67.js",
     "static/media/kanji_graph.png": "/static/media/kanji_graph.de1e56624ef0f3c6b46d.png",
     "static/media/nn_background.png": "/static/media/nn_background.5b7cc9244696c9cebc9f.png",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
@@ -29,13 +29,13 @@
     "static/media/bodenseeNight.JPG": "/static/media/bodenseeNight.72bd31af3a2adb0e184c.JPG",
     "static/media/kix777.JPG": "/static/media/kix777.e92708dc3888a4038531.JPG",
     "static/media/text_replacement.png": "/static/media/text_replacement.3f4753bf94d694554bf8.png",
-    "static/media/netgan.png": "/static/media/netgan.e1a6bda0d72fefc99ff6.png",
     "static/media/tokyo_skyline.JPG": "/static/media/tokyo_skyline.85f065bf1bf75d2ace21.JPG",
     "static/media/mucA320neo.JPG": "/static/media/mucA320neo.a56e63197524258dbb25.JPG",
     "static/media/common_words.png": "/static/media/common_words.3d45d4f5714491f7d9cd.png",
     "static/media/kanji_vs_hiragana.png": "/static/media/kanji_vs_hiragana.b95336c8e8175893193f.png",
     "static/media/kanji-graph.JPG": "/static/media/kanji-graph.2177dc32b0e469ecf9a7.JPG",
     "static/media/solver_convergence.png": "/static/media/solver_convergence.d796dcdb5e1e1f00315f.png",
+    "static/media/netgan.png": "/static/media/netgan.874271ab87e628c8998a.png",
     "static/media/vocab_sheet.png": "/static/media/vocab_sheet.6a4483973d5e613153d3.png",
     "static/media/deepwalk.png": "/static/media/deepwalk.039b243fa556b7d61e8d.png",
     "static/media/chatgpt-japanese-1.JPG": "/static/media/chatgpt-japanese-1.c209f42d9fb377c7a557.JPG",
@@ -45,11 +45,11 @@
     "static/media/sound_wave.jpg": "/static/media/sound_wave.1770e9bde4cf76b16eda.jpg",
     "static/media/kanji_relations.png": "/static/media/kanji_relations.e166863d9b3e10c427cb.png",
     "index.html": "/index.html",
-    "main.824d4494.css.map": "/static/css/main.824d4494.css.map",
-    "main.4aba83a5.js.map": "/static/js/main.4aba83a5.js.map"
+    "main.0342bef5.css.map": "/static/css/main.0342bef5.css.map",
+    "main.9b8b9a67.js.map": "/static/js/main.9b8b9a67.js.map"
   },
   "entrypoints": [
-    "static/css/main.824d4494.css",
-    "static/js/main.4aba83a5.js"
+    "static/css/main.0342bef5.css",
+    "static/js/main.9b8b9a67.js"
   ]
 }
