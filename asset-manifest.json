@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.5151bfc2.css",
-    "main.js": "/static/js/main.9b8b9a67.js",
+    "main.js": "/static/js/main.1a08a221.js",
     "static/media/kanji_graph.png": "/static/media/kanji_graph.de1e56624ef0f3c6b46d.png",
     "static/media/nn_background.png": "/static/media/nn_background.5b7cc9244696c9cebc9f.png",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
@@ -46,10 +46,10 @@
     "static/media/kanji_relations.png": "/static/media/kanji_relations.e166863d9b3e10c427cb.png",
     "index.html": "/index.html",
     "main.5151bfc2.css.map": "/static/css/main.5151bfc2.css.map",
-    "main.9b8b9a67.js.map": "/static/js/main.9b8b9a67.js.map"
+    "main.1a08a221.js.map": "/static/js/main.1a08a221.js.map"
   },
   "entrypoints": [
     "static/css/main.5151bfc2.css",
-    "static/js/main.9b8b9a67.js"
+    "static/js/main.1a08a221.js"
   ]
 }
