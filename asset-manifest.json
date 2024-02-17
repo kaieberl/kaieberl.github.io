@@ -1,20 +1,19 @@
 {
   "files": {
     "main.css": "/static/css/main.824d4494.css",
-    "main.js": "/static/js/main.cda84908.js",
-    "static/media/tokyo_skyline.JPG": "/static/media/tokyo_skyline.a3c168ef249db8e64b9b.JPG",
-    "static/media/tokyo_palace.JPG": "/static/media/tokyo_palace.93c3bc0730220f9afc3c.JPG",
-    "static/media/tokyo_palace_water.JPG": "/static/media/tokyo_palace_water.d82a9374cedafa634a96.JPG",
-    "static/media/odaiba_beach.JPG": "/static/media/odaiba_beach.a2c269617835278144ef.JPG",
+    "main.js": "/static/js/main.8a56a0c8.js",
     "static/media/kanji_graph.png": "/static/media/kanji_graph.de1e56624ef0f3c6b46d.png",
     "static/media/nn_background.png": "/static/media/nn_background.5b7cc9244696c9cebc9f.png",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
     "static/media/otteryChurch.jpg": "/static/media/otteryChurch.07dd4b5d9142322b5495.jpg",
+    "static/media/odaiba_beach.JPG": "/static/media/odaiba_beach.b23df6831d78cd4d086a.JPG",
     "static/media/exeterA320neo.jpg": "/static/media/exeterA320neo.1159d0209c963e9b06c9.jpg",
     "static/media/practice_text.png": "/static/media/practice_text.553f8d14fb8e2257a54b.png",
     "static/media/connected_components.png": "/static/media/connected_components.9aa707ad95056dc9258c.png",
     "static/media/exeterRails.JPG": "/static/media/exeterRails.97f323bc1a3dab64fbfb.JPG",
     "static/media/connected_components_2.png": "/static/media/connected_components_2.837d10d48662ea2116d2.png",
+    "static/media/tokyo_palace.JPG": "/static/media/tokyo_palace.f27c24a287288ad413de.JPG",
+    "static/media/tokyo_palace_water.JPG": "/static/media/tokyo_palace_water.c82a9c7cd4a2561681e5.JPG",
     "static/media/rewritten_text.png": "/static/media/rewritten_text.64072d76405b16f59a7c.png",
     "static/media/exeterBus.jpg": "/static/media/exeterBus.c27df44adb013225908c.jpg",
     "static/media/exeterExeBridge.jpg": "/static/media/exeterExeBridge.10871bf2e4591d77b83a.jpg",
@@ -28,8 +27,10 @@
     "static/media/exeterCarNight.JPG": "/static/media/exeterCarNight.9d10a190ef81fb5235fb.JPG",
     "static/media/remote_sensing.png": "/static/media/remote_sensing.4f5f42b36dbb80ccda7f.png",
     "static/media/bodenseeNight.JPG": "/static/media/bodenseeNight.72bd31af3a2adb0e184c.JPG",
+    "static/media/kix777.JPG": "/static/media/kix777.e92708dc3888a4038531.JPG",
     "static/media/text_replacement.png": "/static/media/text_replacement.3f4753bf94d694554bf8.png",
     "static/media/netgan.png": "/static/media/netgan.e1a6bda0d72fefc99ff6.png",
+    "static/media/tokyo_skyline.JPG": "/static/media/tokyo_skyline.85f065bf1bf75d2ace21.JPG",
     "static/media/mucA320neo.JPG": "/static/media/mucA320neo.a56e63197524258dbb25.JPG",
     "static/media/common_words.png": "/static/media/common_words.3d45d4f5714491f7d9cd.png",
     "static/media/kanji_vs_hiragana.png": "/static/media/kanji_vs_hiragana.b95336c8e8175893193f.png",
@@ -45,10 +46,10 @@
     "static/media/kanji_relations.png": "/static/media/kanji_relations.e166863d9b3e10c427cb.png",
     "index.html": "/index.html",
     "main.824d4494.css.map": "/static/css/main.824d4494.css.map",
-    "main.cda84908.js.map": "/static/js/main.cda84908.js.map"
+    "main.8a56a0c8.js.map": "/static/js/main.8a56a0c8.js.map"
   },
   "entrypoints": [
     "static/css/main.824d4494.css",
-    "static/js/main.cda84908.js"
+    "static/js/main.8a56a0c8.js"
   ]
 }
