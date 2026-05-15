@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.f8646e1b.css",
-    "main.js": "/static/js/main.7d46da37.js",
+    "main.css": "/static/css/main.e3193b5d.css",
+    "main.js": "/static/js/main.b5da94fc.js",
     "static/media/kanji_graph.png": "/static/media/kanji_graph.de1e56624ef0f3c6b46d.png",
     "static/media/nn_background.png": "/static/media/nn_background.5b7cc9244696c9cebc9f.png",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
@@ -45,11 +45,11 @@
     "static/media/sound_wave.jpg": "/static/media/sound_wave.1770e9bde4cf76b16eda.jpg",
     "static/media/kanji_relations.png": "/static/media/kanji_relations.e166863d9b3e10c427cb.png",
     "index.html": "/index.html",
-    "main.f8646e1b.css.map": "/static/css/main.f8646e1b.css.map",
-    "main.7d46da37.js.map": "/static/js/main.7d46da37.js.map"
+    "main.e3193b5d.css.map": "/static/css/main.e3193b5d.css.map",
+    "main.b5da94fc.js.map": "/static/js/main.b5da94fc.js.map"
   },
   "entrypoints": [
-    "static/css/main.f8646e1b.css",
-    "static/js/main.7d46da37.js"
+    "static/css/main.e3193b5d.css",
+    "static/js/main.b5da94fc.js"
   ]
 }
