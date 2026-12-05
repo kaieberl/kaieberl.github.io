@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/static/css/main.29d35bb4.css",
-    "main.js": "/static/js/main.d4e9d9e8.js",
+    "main.js": "/static/js/main.61df2c0b.js",
     "static/media/exeterQuaysideHouse.JPG": "/static/media/exeterQuaysideHouse.e0b19b636f42e968b883.JPG",
     "static/media/otteryChurch.jpg": "/static/media/otteryChurch.07dd4b5d9142322b5495.jpg",
     "static/media/odaiba_beach.JPG": "/static/media/odaiba_beach.b23df6831d78cd4d086a.JPG",
@@ -29,10 +29,10 @@
     "static/media/sound_wave.jpg": "/static/media/sound_wave.1770e9bde4cf76b16eda.jpg",
     "index.html": "/index.html",
     "main.29d35bb4.css.map": "/static/css/main.29d35bb4.css.map",
-    "main.d4e9d9e8.js.map": "/static/js/main.d4e9d9e8.js.map"
+    "main.61df2c0b.js.map": "/static/js/main.61df2c0b.js.map"
   },
   "entrypoints": [
     "static/css/main.29d35bb4.css",
-    "static/js/main.d4e9d9e8.js"
+    "static/js/main.61df2c0b.js"
   ]
 }
